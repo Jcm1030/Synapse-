@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "kind": "project",
+  "name": "SYNAPSE",
+  "description": "",
+  "author": "J.C. Medina",
+  "createdBy": "CodeAssist",
+  "exportedAt": 1796776979897,
+  "isAndroid": true,
+  "packageName": "com.synapse.research",
+  "moduleCount": 3,
+  "modules": [
+    "app",
+    "sqflite_android",
+    "synapse"
+  ],
+  "moduleInfos": [
+    {
+      "name": "app",
+      "path": "android/app",
+      "type": "android-app",
+      "files": 11,
+      "size": 10460
+    },
+    {
+      "name": "sqflite_android",
+      "path": ".dart_tool/codeassist/android-plugins/sqflite_android",
+      "type": "android-lib",
+      "files": 23,
+      "size": 93904
+    },
+    {
+      "name": "synapse",
+      "path": "",
+      "type": "dart-package",
+      "files": 132,
+      "size": 45062016
+    }
+  ],
+  "fileCount": 166,
+  "uncompressedSize": 45166380,
+  "hasBundledDeps": false,
+  "iconEntry": null,
+  "store": null
+}

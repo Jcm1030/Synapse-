@@ -1,0 +1,6 @@
+#v2
+3
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/synapse/pubspec.yaml	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/synapse/test/knowledge_node_test.dart	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/synapse/test/knowledge_repository_test.dart	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/synapse/lib/core/database/synapse_database.dart	0	0	text

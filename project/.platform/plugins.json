@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "required": [
+    {
+      "id": "android-support",
+      "name": "Android Support"
+    },
+    {
+      "id": "dev.codeassist.dart",
+      "name": "Dart"
+    }
+  ]
+}

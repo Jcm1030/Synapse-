@@ -1,0 +1,7 @@
+M	synapse
+M	app
+D	app	lib	io.flutter:flutter_embedding_debug:1.0.0-89c39edfdfae2949f6806e4a315c0c08522238b7	IMPLEMENTATION	debug
+D	app	lib	io.flutter:flutter_embedding_release:1.0.0-89c39edfdfae2949f6806e4a315c0c08522238b7	IMPLEMENTATION	release
+D	app	module	sqflite_android	IMPLEMENTATION	
+M	sqflite_android
+D	sqflite_android	lib	io.flutter:flutter_embedding_debug:1.0.0-89c39edfdfae2949f6806e4a315c0c08522238b7	COMPILE_ONLY	

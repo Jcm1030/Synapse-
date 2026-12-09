@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "SYNAPSE",
+      "name": "SYNAPSE",
+      "root": "",
+      "buildSystem": "pub",
+      "settings": {},
+      "modules": [
+        {
+          "id": "app",
+          "name": "app",
+          "dir": "android/app"
+        },
+        {
+          "id": "sqflite_android",
+          "name": "sqflite_android",
+          "dir": ".dart_tool/codeassist/android-plugins/sqflite_android"
+        },
+        {
+          "id": "synapse",
+          "name": "synapse",
+          "dir": "."
+        }
+      ],
+      "libraries": []
+    }
+  ]
+}
